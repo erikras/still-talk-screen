@@ -1,0 +1,25 @@
+{
+  "name": "still-talk-screen",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The screen on the TRMNL I hold up in \"Rendering React at 0.0011 FPS\"",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "dev": "still dev --rerender 60"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@still-react/react": "0.3.0",
+    "react": "19.0.0"
+  },
+  "devDependencies": {
+    "@still-react/cli": "0.3.0",
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.0"
+  }
+}
